@@ -81,7 +81,7 @@ Hey, I'm **Hirun** 👋 — a Software Engineering student who treats every proj
 ## 📡 GitHub Signal
 
 <p align="center">
-  <img src="assets/github-signal.svg" width="840" alt="Hirun's GitHub metrics — 83 repositories, 1,462 contributions and 212 commits in the last year, a 14-day longest streak, and a language spectrum across 27 languages led by TypeScript, JavaScript and Java" />
+  <img src="assets/github-signal.svg" width="840" alt="Hirun's GitHub metrics — 95 repositories, 4,493 contributions and 452 commits in the last year, an 18-day longest streak, and a language spectrum across 29 languages led by TypeScript, Kotlin and JavaScript" />
 </p>
 
 ## 🌠 Contribution Constellation
